@@ -94,6 +94,7 @@ async function loadRooms(containerId, selectId, lang="ru"){
       const bookText = translations.bookNow?.[lang] || translations.bookNow?.ru || "Забронировать";
       const priceText = room.price ? `от ${room.price} ₼/ночь` : "";
 
+<<<<<<< HEAD
       const mediaChildren = [el("img", {src:room.image, alt:title})];
       if (priceText){
         mediaChildren.push(el("span", {class:"room-card__price", text:priceText}));
@@ -120,6 +121,36 @@ async function loadRooms(containerId, selectId, lang="ru"){
       ]);
 
       container.appendChild(article);
+=======
+      const bodyChildren = [
+        el("h5", {class:"card-title", text:title}),
+        el("p", {class:"card-text text-secondary", text:desc})
+      ];
+      if (priceText){
+        bodyChildren.push(el("div", {class:"fw-semibold mt-2", text:priceText}));
+      }
+      bodyChildren.push(
+        el("div", {class:"d-flex flex-column gap-2 mt-auto"}, [
+          el("button", {type:"button", class:"btn btn-outline-gold ripple js-room-detail", text:detailText}),
+          el("button", {type:"button", class:"btn btn-gold ripple js-book-room", text:bookText})
+        ])
+      );
+
+      const card = el("div", {
+        class:"col-md-4",
+        "data-room-index":String(idx),
+        "data-room-id":String(room.id),
+        "data-aos":"fade-up",
+        "data-aos-delay":String(idx*100)
+      }, [
+        el("div", {class:"card h-100"}, [
+          el("img", {src:room.image, alt:title, class:"card-img-top"}),
+          el("div", {class:"card-body d-flex flex-column"}, bodyChildren)
+        ])
+      ]);
+
+      container.appendChild(card);
+>>>>>>> origin/main
     }
 
     if (select){
@@ -158,6 +189,7 @@ async function loadGallery(containerId){
     ];
   }
 
+<<<<<<< HEAD
   const normalized = galleryData.map((img, idx)=> typeof img === "string" ? {src:img, alt:`Hotel photo ${idx+1}`} : img);
   galleryData = normalized;
   const lightbox = document.getElementById("lightbox");
@@ -176,6 +208,16 @@ async function loadGallery(containerId){
     });
     container.appendChild(item);
   });
+=======
+  galleryData
+    .map((img, idx)=> typeof img === "string" ? {src:img, alt:`Hotel photo ${idx+1}`} : img)
+    .forEach((img, idx)=>{
+      const col = el("div", {class:"col-12 col-md-4", "data-aos":"zoom-in", "data-aos-delay":String(idx*80)}, [
+        el("img", {src:img.src, alt:img.alt || "Gallery image", class:"img-fluid rounded-4 shadow-sm"})
+      ]);
+      container.appendChild(col);
+    });
+>>>>>>> origin/main
 
   if (window.AOS) AOS.refresh();
 }
@@ -198,6 +240,7 @@ async function loadReviews(containerId, lang="ru"){
     const country = (rv.country || rv.countryCode || "").toString().toUpperCase();
     const flag = country ? `${COUNTRY_FLAGS[country] || "🌍"} ${country}` : "";
 
+<<<<<<< HEAD
     const author = el("div", {class:"testimonial-author"}, [
       el("div", {class:"testimonial-author__avatar", text:getInitials(name)}),
       el("div", {class:"testimonial-author__info"}, [
@@ -218,6 +261,25 @@ async function loadReviews(containerId, lang="ru"){
       "data-aos-delay":String(idx*100)
     }, content);
 
+=======
+    const header = el("div", {class:"review-head"}, [
+      el("div", {class:"avatar", text:getInitials(name)}),
+      el("div", {class:"d-flex flex-column"}, [
+        el("strong", {text:name}),
+        flag ? el("div", {class:"text-secondary small", text:flag}) : null
+      ].filter(Boolean))
+    ]);
+
+    const body = [header];
+    if (rating){
+      body.push(el("div", {class:"stars mb-2", text:"★".repeat(rating)}));
+    }
+    body.push(el("p", {class:"mb-0", text:`"${text}"`}));
+
+    const card = el("div", {class:"col-md-4", "data-aos":"fade-up", "data-aos-delay":String(idx*100)}, [
+      el("div", {class:"review-card h-100"}, body)
+    ]);
+>>>>>>> origin/main
     container.appendChild(card);
   });
 
@@ -250,20 +312,38 @@ function initReviewForm(formId, containerId){
 
     const flag = country ? `${COUNTRY_FLAGS[country] || "🌍"} ${country}` : "";
     const nodes = [
+<<<<<<< HEAD
       el("div", {class:"testimonial-author"}, [
         el("div", {class:"testimonial-author__avatar", text:getInitials(name)}),
         el("div", {class:"testimonial-author__info"}, [
           el("span", {class:"testimonial-author__name", text:name}),
           flag ? el("span", {class:"testimonial-author__meta", text:flag}) : null
+=======
+      el("div", {class:"review-head"}, [
+        el("div", {class:"avatar", text:getInitials(name)}),
+        el("div", {class:"d-flex flex-column"}, [
+          el("strong", {text:name}),
+          flag ? el("div", {class:"text-secondary small", text:flag}) : null
+>>>>>>> origin/main
         ].filter(Boolean))
       ])
     ];
     if (rating > 0){
+<<<<<<< HEAD
       nodes.push(el("div", {class:"stars", text:"★".repeat(Math.min(5, rating))}));
     }
     nodes.push(el("p", {class:"mb-0", text:text}));
 
     const card = el("article", {class:"testimonial-card", "data-aos":"fade-up"}, nodes);
+=======
+      nodes.push(el("div", {class:"stars mb-2", text:"★".repeat(Math.min(5, rating))}));
+    }
+    nodes.push(el("p", {class:"mb-0", text:`"${text}"`}));
+
+    const card = el("div", {class:"col-md-4", "data-aos":"fade-up"}, [
+      el("div", {class:"review-card h-100"}, nodes)
+    ]);
+>>>>>>> origin/main
     list.prepend(card);
     if (window.AOS) AOS.refresh();
     form.reset();
@@ -412,6 +492,7 @@ function initLanguageSwitch(){
       try{ localStorage.setItem("lang", lang); }catch(_){ /* ignore */ }
       updateCurrentFlag(lang);
       initLanguage(lang);
+<<<<<<< HEAD
       const prevHero = document.getElementById("heroRoomSelect")?.value || "";
       const prevBooking = document.getElementById("roomSelect")?.value || "";
       await loadRooms("roomsContainer", null, lang);
@@ -424,6 +505,13 @@ function initLanguageSwitch(){
       if (prevBooking){
         const bookingSelect = document.getElementById("roomSelect");
         if (bookingSelect) bookingSelect.value = prevBooking;
+=======
+      const prevSelection = document.getElementById("heroRoomSelect")?.value || "";
+      await loadRooms("roomsContainer", "heroRoomSelect", lang);
+      if (prevSelection){
+        const heroSelect = document.getElementById("heroRoomSelect");
+        if (heroSelect) heroSelect.value = prevSelection;
+>>>>>>> origin/main
       }
       initHeroBookingForm();
       if (document.getElementById("roomsDetailedContainer")){
@@ -485,6 +573,7 @@ document.addEventListener("DOMContentLoaded", async ()=>{
 
   // Sections
   await loadBookingForm("bookingFormContainer", "room", preferredLang);
+<<<<<<< HEAD
   const queryRoomId = getQueryParam("roomId");
   const queryRoomName = getQueryParam("room");
   await loadRooms("roomsContainer", null, preferredLang);
@@ -496,11 +585,24 @@ document.addEventListener("DOMContentLoaded", async ()=>{
   }
   initHeroBookingForm();
   prefillBookingForm(queryRoomId, queryRoomName);
+=======
+  const pre = getQueryParam("roomId");
+  await loadRooms("roomsContainer","heroRoomSelect", preferredLang);
+  const heroSelect = document.getElementById("heroRoomSelect");
+  if (pre && heroSelect){
+    heroSelect.value = pre;
+  }
+  initHeroBookingForm();
+>>>>>>> origin/main
   const onRoomsPage = window.location.pathname.endsWith("/rooms.html") || window.location.pathname.endsWith("rooms.html");
   if (onRoomsPage){
     await loadRoomsDetailed("roomsDetailedContainer", preferredLang);
   }
+<<<<<<< HEAD
   await loadGallery("galleryGrid");
+=======
+  await loadGallery("galleryContainer");
+>>>>>>> origin/main
   await loadReviews("reviewsContainer", preferredLang);
   initReviewForm("reviewForm","reviewsContainer");
   attachRoomListeners("roomsContainer");
@@ -562,6 +664,7 @@ async function loadRoomsDetailed(containerId="roomsDetailedContainer", lang="ru"
       featureList.appendChild(li);
     });
 
+<<<<<<< HEAD
     const priceNode = room.price ? el("div", {class:"price-tag", text:`от ${room.price} ₼/ночь`}) : null;
     const actions = el("div", {class:"actions"}, [
       priceNode,
@@ -570,14 +673,25 @@ async function loadRoomsDetailed(containerId="roomsDetailedContainer", lang="ru"
 
     const detail = el("article", {
       class:"room-detail",
+=======
+    const row = el("div",{
+      class:"row align-items-center g-4 mb-4 room-detail-row",
+>>>>>>> origin/main
       "data-room-id": String(room.id),
       "data-aos":"fade-up",
       "data-aos-delay": String(idx*80)
     }, [
+<<<<<<< HEAD
       el("div", {class:"room-detail__media"}, [el("img", {src:room.image, alt:title})]),
       el("div", {class:"room-detail__body"}, [
         el("h3", {text:title}),
         el("p", {text:desc}),
+=======
+      el("div",{class:"col-lg-5"},[ el("img",{src:room.image, alt:title, class:"img-fluid rounded-4 shadow-sm"}) ]),
+      el("div",{class:"col-lg-7"},[
+        el("h3",{class:"mb-2", text:title}),
+        el("p",{class:"text-secondary mb-2", text:desc}),
+>>>>>>> origin/main
         featureList,
         actions
       ])
@@ -681,7 +795,11 @@ function attachRoomListeners(containerId="roomsContainer"){
       return;
     }
 
+<<<<<<< HEAD
     if (event.target.closest(".room-card")){
+=======
+    if (event.target.closest(".card")){
+>>>>>>> origin/main
       window.location.href = `rooms.html?id=${encodeURIComponent(room.id)}`;
     }
   });
@@ -729,8 +847,51 @@ function prefillBookingForm(roomId, roomName){
 async function initBookingForm(){
   const form = document.getElementById("bookingForm");
   if (!form) return;
+<<<<<<< HEAD
 
   form.addEventListener("submit", (e)=>{
+=======
+  // load rooms for select
+  if (!window.roomsData || window.roomsData.length===0){
+    const res = await fetch("data/rooms.json"); window.roomsData = await res.json();
+  }
+  const sel = document.getElementById("bRoom");
+  const lang = window.currentLang || "ru";
+  window.roomsData.forEach(r=>{
+    const opt = document.createElement("option");
+    const label = r.title?.[lang] || r.title?.ru || ("Номер "+r.id);
+    opt.value = label;
+    opt.textContent = label;
+    opt.dataset.roomId = String(r.id);
+    sel.appendChild(opt);
+  });
+  // prefill from ?room
+  const pre = qs("room");
+  if (pre){
+    [...sel.options].forEach(o=>{ if (o.value.toLowerCase()===pre.toLowerCase()) sel.value=o.value; });
+  }
+  const preId = qs("roomId");
+  if (preId && !pre){
+    [...sel.options].forEach(o=>{ if (o.dataset.roomId === preId) sel.value = o.value; });
+  }
+  const qCheckin = qs("checkin");
+  const qCheckout = qs("checkout");
+  const qGuests = qs("guests");
+  if (qCheckin){
+    const el = document.getElementById("bCheckin");
+    if (el) el.value = qCheckin;
+  }
+  if (qCheckout){
+    const el = document.getElementById("bCheckout");
+    if (el) el.value = qCheckout;
+  }
+  if (qGuests){
+    const el = document.getElementById("bGuests");
+    if (el) el.value = qGuests;
+  }
+  // handle submit
+  form.addEventListener("submit", async (e)=>{
+>>>>>>> origin/main
     e.preventDefault();
     const payload = {
       name: document.getElementById("name")?.value.trim() || "",
@@ -780,3 +941,52 @@ function openLightbox(index, list){
   lb.onclick = (e)=>{ if (e.target===lb) lb.classList.remove("is-open"); };
 }
 
+<<<<<<< HEAD
+=======
+// === Reviews helpers ===
+function starString(n){ return "★★★★★".slice(0, n) + "☆☆☆☆☆".slice(0, 5-n); }
+
+// === Homepage Gallery (carousel) ===
+async function buildHomeGallery(){
+  const track = document.getElementById("homeGallery");
+  if (!track) return;
+  // Try to fetch from data/gallery.json; fallback to defaults
+  let list = [];
+  try{
+    const res = await fetch("data/gallery.json", {cache:"no-store"});
+    if (res.ok) list = await res.json();
+  }catch(e){ /* ignore */ }
+  if (!Array.isArray(list) || list.length===0){
+    list = [
+      "images/gallery1.jpg","images/gallery2.jpg","images/gallery3.jpg",
+      "images/gallery4.jpg","images/gallery5.jpg","images/gallery6.jpg"
+    ];
+  }
+  // Normalize to [{src, alt}]
+  list = list.map((it,i)=> typeof it==="string" ? {src:it, alt:"Hotel photo "+(i+1)} : it);
+
+  track.innerHTML = "";
+  list.forEach((it)=>{
+    const wrap = document.createElement("div");
+    wrap.className = "carousel-item";
+    const img = document.createElement("img");
+    img.loading = "lazy";
+    img.src = it.src;
+    img.alt = it.alt || "Hotel photo";
+    // Click → go to full Gallery page
+    img.addEventListener("click", ()=> window.location.href = "gallery.html");
+    wrap.appendChild(img);
+    track.appendChild(wrap);
+  });
+
+  // Arrows
+  const left = document.querySelector(".js-gal-left");
+  const right = document.querySelector(".js-gal-right");
+  const scrollBy = Math.floor(track.clientWidth * 0.9) || 400;
+  if (left && right){
+    left.onclick = ()=> track.scrollBy({left:-scrollBy, behavior:"smooth"});
+    right.onclick = ()=> track.scrollBy({left: scrollBy, behavior:"smooth"});
+  }
+}
+document.addEventListener("DOMContentLoaded", buildHomeGallery);
+>>>>>>> origin/main
