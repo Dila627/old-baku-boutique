@@ -17,10 +17,7 @@
   --transition-base: all 0.3s ease;
 }
 
-<<<<<<< HEAD
-html {
-  scroll-behavior: smooth;
-=======
+<<<<<<<<< Temporary merge branch 1
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
@@ -123,7 +120,10 @@ footer{
   background:#fff; color:var(--muted);
   border-top:1px solid var(--border);
   z-index:1030;
->>>>>>> origin/main
+=========
+html {
+  scroll-behavior: smooth;
+>>>>>>>>> Temporary merge branch 2
 }
 
 body {
@@ -295,11 +295,7 @@ a:hover {
   letter-spacing: 1px;
 }
 
-<<<<<<< HEAD
-.brand-text strong {
-  font-family: var(--font-serif);
-  font-size: 1.2rem;
-=======
+<<<<<<<<< Temporary merge branch 1
 /* === Room cards clickable === */
 .room-card{ cursor: pointer; }
 .room-card .btn{ cursor: pointer; }
@@ -314,7 +310,11 @@ a:hover {
   box-shadow: var(--shadow);
   padding:18px;
   height:100%;
->>>>>>> origin/main
+=========
+.brand-text strong {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+>>>>>>>>> Temporary merge branch 2
 }
 
 .nav-link {
@@ -422,13 +422,7 @@ a:hover {
   object-fit: cover;
 }
 
-<<<<<<< HEAD
-.hero-media::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(140deg, rgba(33, 91, 99, 0.1), transparent 55%);
-=======
+<<<<<<<<< Temporary merge branch 1
 /* --- Carousel (home gallery) --- */
 .carousel-strip{ position:relative; }
 .carousel-track{
@@ -443,7 +437,13 @@ a:hover {
 }
 .carousel-btn{
   pointer-events:auto; border:none; background:rgba(255,255,255,.9); border-radius:50%; width:40px; height:40px; display:grid; place-items:center; box-shadow: var(--shadow);
->>>>>>> origin/main
+=========
+.hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(140deg, rgba(33, 91, 99, 0.1), transparent 55%);
+>>>>>>>>> Temporary merge branch 2
 }
 
 .hero-booking {
