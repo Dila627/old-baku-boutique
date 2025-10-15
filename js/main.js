@@ -600,6 +600,17 @@ async function loadRoomsDetailed(containerId="roomsDetailedContainer", lang="ru"
   }
 }
 
+  const highlightId = getQueryParam("id") || getQueryParam("roomId");
+  if (highlightId){
+    const safeId = String(highlightId).replace(/"/g, '\\"');
+    const match = container.querySelector(`[data-room-id="${safeId}"]`);
+    if (match){
+      match.classList.add("room-highlight");
+      match.scrollIntoView({behavior:"smooth", block:"center"});
+      setTimeout(()=> match.classList.remove("room-highlight"), 2200);
+    }
+  }
+}
 
 
 // === Rooms "Подробнее" modal/gallery ===
