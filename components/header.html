@@ -1,27 +1,36 @@
-<header>
-  <nav class="navbar navbar-expand-lg navbar-light fixed-top blur-nav">
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg navbar-light site-navbar">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="index.html">Old Baku</a>
+      <a class="navbar-brand" href="index.html" aria-label="Old Baku Boutique Hotel">
+        <span class="brand-mark">OB</span>
+        <span class="brand-text">
+          <strong>Old Baku</strong>
+          <small>Boutique Hotel</small>
+        </span>
+      </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="nav">
-        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
           <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
-          <li class="nav-item"><a class="nav-link" href="about.html" id="aboutLink">О нас</a></li>
-          <li class="nav-item"><a class="nav-link" href="rooms.html" id="roomsLink">Номера</a></li>
-          <li class="nav-item"><a class="nav-link" href="gallery.html" id="galleryLink">Галерея</a></li>
-          <li class="nav-item"><a class="nav-link" href="testimonials.html" id="reviewsLink">Отзывы</a></li>
-          <!-- Language flags -->
+          <li class="nav-item"><a class="nav-link" id="aboutLink" href="about.html">О нас</a></li>
+          <li class="nav-item"><a class="nav-link" id="roomsLink" href="rooms.html">Номера</a></li>
+          <li class="nav-item"><a class="nav-link" id="servicesLink" href="services.html">Услуги</a></li>
+          <li class="nav-item"><a class="nav-link" id="galleryLink" href="gallery.html">Галерея</a></li>
+          <li class="nav-item"><a class="nav-link" id="reviewsLink" href="testimonials.html">Отзывы</a></li>
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle d-flex align-items-center gap-2 lang-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Change language">
-              <span class="flag current-flag" data-lang-current="ru" aria-hidden="true">🇷🇺</span>
+            <a class="nav-link dropdown-toggle lang-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Change language">
+              <span class="flag current-flag" data-lang-current="ru">🇷🇺</span>
             </a>
             <ul class="dropdown-menu dropdown-menu-end">
               <li><a class="dropdown-item d-flex align-items-center gap-2 lang-item" href="#" data-lang="ru"><span class="flag">🇷🇺</span><span>Русский</span></a></li>
               <li><a class="dropdown-item d-flex align-items-center gap-2 lang-item" href="#" data-lang="en"><span class="flag">🇺🇸</span><span>English</span></a></li>
               <li><a class="dropdown-item d-flex align-items-center gap-2 lang-item" href="#" data-lang="kz"><span class="flag">🇰🇿</span><span>Қазақша</span></a></li>
             </ul>
+          </li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-accent" id="bookingLink" href="booking_contacts.html">Бронирование</a>
           </li>
         </ul>
       </div>

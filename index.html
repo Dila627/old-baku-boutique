@@ -7,182 +7,216 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-  <!-- Header -->
   <div id="headerContainer"></div>
 
-  <!-- Hero -->
-  <section id="hero" class="first-section vh-100 d-flex align-items-center text-white position-relative">
-    <div class="bg-cover" style="background-image:url('images/hero.jpg');"></div>
-    <div class="container position-relative" data-aos="fade-up">
-      <h1 id="heroTitle" class="display-4 fw-bold">Добро пожаловать в Old Baku Boutique Hotel</h1>
-      <p id="heroLead" class="lead mt-3">Мини-отель в центре исторического Баку</p>
-      <a href="#booking" id="bookingButton" class="btn btn-gold btn-lg mt-4 ripple">Забронировать сейчас</a>
-    </div>
-    <div class="scroll-indicator" aria-hidden="true"></div>
-  </section>
-
-  <!-- About -->
-  <section id="about" class="py-5">
-    <div class="container">
-      <div class="row align-items-center g-4">
-        <div class="col-lg-6" data-aos="fade-right">
-          <img src="images/gallery1.jpg" class="img-fluid rounded-4 shadow-lg" alt="Old Baku Boutique Interior">
-        </div>
-        <div class="col-lg-6" data-aos="fade-left">
-          <h2 id="aboutTitle" class="mb-3">О нас</h2>
-          <p id="aboutText" class="text-secondary fs-5">
-            Old Baku Boutique Hotel — уютный мини-отель в историческом центре Баку, всего в 200 м от Дворца Ширваншахов.
-            Рядом с отелем — Maiden Tower, Музей ковра и Fountains Square.
-           <a href="about.html" class="link-offset-2 link-underline link-underline-opacity-0">Подробнее</a>
-</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Rooms -->
-  <section id="rooms" class="py-5 bg-light">
-    <div class="container">
-      <h2 id="roomsTitle" class="text-center mb-4">Наши номера</h2>
-      <div id="roomsContainer" class="row g-4"></div>
-    </div>
-  </section>
-
-  <!-- Services -->
-  <section id="services" class="py-5">
-    <div class="container">
-      <h2 id="servicesTitle" class="text-center mb-4">Услуги</h2>
-      <div class="row g-4">
-        <div class="col-6 col-md-3" data-aos="zoom-in">
-          <div class="feature-card text-center p-4 rounded-4 shadow-sm h-100">
-            <div class="feature-icon mb-3">🍽️</div>
-            <h5 class="mb-1">Ресторан</h5>
-            <p class="text-secondary small mb-0">Завтрак, обед и ужин на территории отеля</p>
-          </div>
-        </div>
-        <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="100">
-          <div class="feature-card text-center p-4 rounded-4 shadow-sm h-100">
-            <div class="feature-icon mb-3">📶</div>
-            <h5 class="mb-1">Wi‑Fi</h5>
-            <p class="text-secondary small mb-0">Бесплатный интернет на всей территории</p>
-          </div>
-        </div>
-        <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="200">
-          <div class="feature-card text-center p-4 rounded-4 shadow-sm h-100">
-            <div class="feature-icon mb-3">🚕</div>
-            <h5 class="mb-1">Трансфер</h5>
-            <p class="text-secondary small mb-0">От/до аэропорта по запросу</p>
-          </div>
-        </div>
-        <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="300">
-          <div class="feature-card text-center p-4 rounded-4 shadow-sm h-100">
-            <div class="feature-icon mb-3">🏛️</div>
-            <h5 class="mb-1">Экскурсии</h5>
-            <p class="text-secondary small mb-0">Туры по историческому Баку</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Gallery (homepage carousel only) -->
-  <section id="gallery" class="py-5 bg-light">
-    <div class="container">
-      <h2 id="galleryTitle" class="text-center mb-4">Галерея</h2>
-      <div class="carousel-strip">
-        <div id="homeGallery" class="carousel-track" aria-label="Галерея фото (карусель)"></div>
-        <div class="carousel-nav">
-          <button class="carousel-btn js-gal-left" aria-label="Назад">‹</button>
-          <button class="carousel-btn js-gal-right" aria-label="Вперёд">›</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Reviews -->
-  <section id="reviews" class="py-5">
-    <div class="container">
-      <h2 id="reviewsTitle" class="text-center mb-4">Отзывы гостей</h2>
-      <div id="reviewsContainer" class="row g-4"></div>
-      <form id="reviewForm" class="mt-4 mx-auto" style="max-width: 680px;" autocomplete="on">
-        <div class="row g-3">
-          <div class="col-md-6">
-            <input id="reviewName" type="text" class="form-control" placeholder="Ваше имя" required>
-          </div>
-          <div class="col-md-6">
-            <input id="reviewEmail" type="email" class="form-control" placeholder="Email" required>
-          </div>
-          <div class="col-12">
-            <input id="reviewText" type="text" class="form-control" placeholder="Ваш отзыв" required>
-          </div>
-          <div class="col-md-6">
-            <select id="reviewCountry" class="form-select" required>
-              <option value="">Страна</option>
-              <option value="RU">🇷🇺 Россия</option>
-              <option value="KZ">🇰🇿 Казахстан</option>
-              <option value="US">🇺🇸 USA</option>
-              <option value="AZ">🇦🇿 Азербайджан</option>
-              <option value="TR">🇹🇷 Türkiye</option>
-              <option value="DE">🇩🇪 Deutschland</option>
-              <option value="GB">🇬🇧 United Kingdom</option>
-              <option value="FR">🇫🇷 France</option>
-              <option value="IT">🇮🇹 Italia</option>
-            </select>
-          </div>
-          <div class="col-md-6 d-flex align-items-center gap-2">
-            <span>Оценка:</span>
-            <div id="reviewStars" class="d-inline-block">
-              <input type="radio" name="rating" value="1" required>★
-              <input type="radio" name="rating" value="2">★
-              <input type="radio" name="rating" value="3">★
-              <input type="radio" name="rating" value="4">★
-              <input type="radio" name="rating" value="5">★
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid align-items-center">
+          <div data-aos="fade-up" data-aos-delay="50">
+            <span class="hero-eyebrow"><i class="bi bi-star"></i> Old Baku Boutique Hotel</span>
+            <h1 class="hero-title" id="heroTitle">Пятизвёздочный комфорт в сердце Ичеришехера</h1>
+            <p class="hero-lead" id="heroLead">Насладитесь светлым современным интерьером и азербайджанским гостеприимством в историческом центре, в нескольких шагах от Девичьей башни и набережной Баку.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="rooms.html" id="discoverRooms" class="btn btn-accent ripple">Выбрать номер</a>
+              <a href="gallery.html" class="btn btn-outline ripple">Смотреть галерею</a>
+            </div>
+            <div class="hero-stats">
+              <div class="hero-stat"><strong>9.6/10</strong><span>Оценка гостей</span></div>
+              <div class="hero-stat"><strong>12</strong><span>Дизайнерских номеров</span></div>
+              <div class="hero-stat"><strong>24/7</strong><span>Персональный сервис</span></div>
             </div>
           </div>
-          <div class="col-12">
-            <button class="btn btn-outline-gold ripple w-100" type="submit">Оставить отзыв</button>
+          <div class="hero-media" data-aos="zoom-in" data-aos-delay="150">
+            <img src="images/hero.jpg" alt="Интерьер Old Baku Boutique Hotel">
+          </div>
+          <div data-aos="fade-left" data-aos-delay="200">
+            <div class="hero-booking">
+              <h3 id="heroBookingTitle">Бронирование номера</h3>
+              <form id="heroBookingForm" class="hero-form">
+                <div class="row g-3">
+                  <div class="col-12">
+                    <label for="heroCheckin" class="form-label" id="heroCheckinLabel">Дата заезда</label>
+                    <input type="date" class="form-control" id="heroCheckin" required>
+                  </div>
+                  <div class="col-12">
+                    <label for="heroCheckout" class="form-label" id="heroCheckoutLabel">Дата отъезда</label>
+                    <input type="date" class="form-control" id="heroCheckout" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="heroGuests" class="form-label" id="heroGuestsLabel">Гости</label>
+                    <select class="form-select" id="heroGuests">
+                      <option value="1">1 гость</option>
+                      <option value="2" selected>2 гостя</option>
+                      <option value="3">3 гостя</option>
+                      <option value="4">4 гостя</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="heroRoomSelect" class="form-label" id="heroRoomLabel">Тип номера</label>
+                    <select class="form-select" id="heroRoomSelect" required></select>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-accent w-100 ripple" id="heroSubmit">Проверить доступность</button>
+                  </div>
+                </div>
+              </form>
+              <div class="hero-trust mt-4">
+                <i class="bi bi-shield-check"></i>
+                <span>Бронируйте напрямую — никаких скрытых комиссий</span>
+              </div>
+            </div>
           </div>
         </div>
-      </form>
-    </div>
-  </section>
+      </div>
+    </section>
 
-  <!-- Booking -->
-  <section id="booking" class="py-5 bg-light">
-    <div class="container">
-      <h2 id="bookingTitle" class="text-center mb-4">Бронирование</h2>
-      <div id="bookingFormContainer"></div>
-    </div>
-  </section>
+    <section class="intro-section">
+      <div class="container">
+        <div class="intro-grid">
+          <div class="intro-card" data-aos="fade-up">
+            <i class="bi bi-geo-alt"></i>
+            <h5>Исторический квартал</h5>
+            <p>Расположен в старом городе, окружённом музеями, ресторанами и атмосферными улицами.</p>
+          </div>
+          <div class="intro-card" data-aos="fade-up" data-aos-delay="100">
+            <i class="bi bi-brightness-high"></i>
+            <h5>Светлые интерьеры</h5>
+            <p>Панорамные окна, авторские материалы и спокойная цветовая палитра для отдыха.</p>
+          </div>
+          <div class="intro-card" data-aos="fade-up" data-aos-delay="200">
+            <i class="bi bi-cup-hot"></i>
+            <h5>Авторский завтрак</h5>
+            <p>Традиционные азербайджанские вкусы, свежие продукты и кафе с видом на город.</p>
+          </div>
+          <div class="intro-card" data-aos="fade-up" data-aos-delay="300">
+            <i class="bi bi-wifi"></i>
+            <h5>Идеально для работы</h5>
+            <p>Высокоскоростной Wi‑Fi, переговорная и круглосуточная поддержка команды.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- Footer -->
+    <section class="section-padding" id="about">
+      <div class="container">
+        <div class="about-section">
+          <div class="about-media" data-aos="zoom-in">
+            <div class="about-media__main">
+              <img src="images/gallery2.jpg" alt="Лобби Old Baku Boutique Hotel">
+            </div>
+            <div class="about-media__accent">
+              <span class="text-muted">С 2015 года</span>
+              <strong>Более 20&nbsp;000 гостей</strong>
+              <span class="text-muted">оценили наш сервис</span>
+            </div>
+          </div>
+          <div class="about-content" data-aos="fade-left" data-aos-delay="120">
+            <span class="section-kicker">Old Baku Boutique</span>
+            <h2 class="section-title" id="aboutTitle">Современное прочтение восточной классики</h2>
+            <p class="section-subtitle" id="aboutText">Мы соединяем изысканный дизайн, персональный сервис и лучшие виды старого города. Просторные номера, солнечные террасы и приватные ужины позволят вам почувствовать себя желанным гостем Баку.</p>
+            <ul class="feature-list">
+              <li><i class="bi bi-door-open"></i> 12 номеров от делюкса до пентхауса с балконом</li>
+              <li><i class="bi bi-flower1"></i> Терраса, спа-капсулы и приватные вечерние программы</li>
+              <li><i class="bi bi-geo"></i> Премиальный трансфер и авторские экскурсии по городу</li>
+            </ul>
+            <a href="about.html" class="btn btn-outline mt-4 ripple">Узнать больше</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-surface" id="rooms">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Signature Suites</span>
+          <h2 class="section-title" id="roomsTitle">Коллекция номеров</h2>
+          <p class="section-subtitle">От уютного Deluxe до просторного Royal Residence — каждый номер оформлен в спокойных тонах и оснащён всем необходимым для продлённого проживания.</p>
+        </div>
+        <div id="roomsContainer" class="rooms-grid"></div>
+      </div>
+    </section>
+
+    <section class="section-padding" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Experience</span>
+          <h2 class="section-title" id="servicesTitle">Индивидуальный сервис</h2>
+          <p class="section-subtitle">Создаём маршрут отдыха под вас — от утренних экскурсий по Ичеришехеру до гастрономических вечеров и wellness-программ.</p>
+        </div>
+        <div class="experience-grid" data-aos="fade-up" data-aos-delay="60">
+          <div class="experience-card">
+            <i class="bi bi-spa"></i>
+            <h5>Капсулы релакса</h5>
+            <p>Эксклюзивные spa-уходы с восточными маслами и персональным терапевтом.</p>
+          </div>
+          <div class="experience-card" data-aos="fade-up" data-aos-delay="120">
+            <i class="bi bi-car-front"></i>
+            <h5>Автопарк премиум</h5>
+            <p>Трансферы и экскурсии на Mercedes Viano, Range Rover и ретро-кабриолетах.</p>
+          </div>
+          <div class="experience-card" data-aos="fade-up" data-aos-delay="180">
+            <i class="bi bi-people"></i>
+            <h5>Консьерж 24/7</h5>
+            <p>Рестораны, закрытые мероприятия, билеты в театр — всё по одному звонку.</p>
+          </div>
+          <div class="experience-card" data-aos="fade-up" data-aos-delay="240">
+            <i class="bi bi-bag-heart"></i>
+            <h5>Шопинг-сопровождение</h5>
+            <p>Индивидуальные подборки дизайнеров, шоу-румы и эксклюзивные коллекции.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-surface" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Gallery</span>
+          <h2 class="section-title" id="galleryTitle">Наша атмосфера</h2>
+          <p class="section-subtitle">Светлые интерьеры, панорамные виды на Девичью башню и приватные зоны для встреч. Нажмите на изображение, чтобы открыть подробную галерею.</p>
+        </div>
+        <div id="galleryGrid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="section-padding" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Testimonials</span>
+          <h2 class="section-title" id="reviewsTitle">Отзывы гостей</h2>
+          <p class="section-subtitle">Путешественники ценят нас за уют, сервис и внимание к деталям. Ваш комфорт — главный ориентир команды Old Baku.</p>
+        </div>
+        <div id="reviewsContainer" class="testimonial-slider"></div>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="container">
+        <div class="cta-section" data-aos="zoom-in">
+          <h2 class="cta-title">Готовы к незабываемому отдыху в Баку?</h2>
+          <p class="cta-text">Оставьте заявку на проживание или свяжитесь с консьержем, чтобы мы подготовили персональную программу отдыха и работы в Old Baku Boutique Hotel.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="booking_contacts.html" class="btn btn-accent ripple">Связаться с нами</a>
+            <a href="services.html" class="btn btn-outline ripple">Услуги отеля</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <div id="footerContainer"></div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-  <script type="module" src="js/translations.js"></script>
   <script type="module" src="js/main.js"></script>
-
-<!-- Room details modal (shared) -->
-<div class="modal fade modal-room" id="roomModal" tabindex="-1" aria-hidden="true">
-  <div class="modal-dialog modal-lg modal-dialog-centered">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title">Номер</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div class="modal-body"></div>
-    </div>
-  </div>
-</div>
 </body>
 </html>
