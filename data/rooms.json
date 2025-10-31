@@ -3,16 +3,16 @@
     "id": 1,
     "image": "images/room1.jpg",
     "title": {
-      "ru": "Budget Twin",
-      "en": "Budget Twin",
-      "kz": "Budget Twin"
+      "ru": "Стандартный трёхместный",
+      "en": "Standard Triple",
+      "kz": "Стандартты үш адамдық"
     },
     "description": {
-      "ru": "Двухместный номер с двумя кроватями. Идеален для коротких поездок.",
-      "en": "Twin room ideal for short stays.",
-      "kz": "Қысқа сапарларға ыңғайлы twin бөлме."
+      "ru": "Светлый номер для семьи или друзей: три односпальные кровати или комбинация 1+1.",
+      "en": "Bright triple room for friends or family: three single beds or a twin configuration.",
+      "kz": "Жарық үш кісілік бөлме: үш жеке төсек немесе 1+1 комбинациясы."
     },
-    "price": 120,
+    "price": 150,
     "features": [
       "wifi",
       "tv",
@@ -21,6 +21,11 @@
       "safe",
       "breakfast"
     ],
+    "beds": {
+      "ru": "3 односпальные кровати или 1 односпальная + 1 большая двуспальная",
+      "en": "3 single beds or 1 single + 1 king bed",
+      "kz": "3 жеке төсек немесе 1 жеке + 1 үлкен қос төсек"
+    },
     "extraImages": [
       "images/room1-1.jpg",
       "images/room1-2.jpg",
@@ -32,16 +37,16 @@
     "id": 2,
     "image": "images/room2.jpg",
     "title": {
-      "ru": "Deluxe Double",
-      "en": "Deluxe Double",
-      "kz": "Deluxe Double"
+      "ru": "Бюджетный двухместный",
+      "en": "Budget Twin",
+      "kz": "Бюджеттік екі адамдық"
     },
     "description": {
-      "ru": "Просторный номер с двуспальной кроватью и рабочей зоной.",
-      "en": "Spacious double with work area.",
-      "kz": "Жұмыс аймағы бар кең double бөлме."
+      "ru": "Тёплый номер для пары: две односпальные кровати или одна большая двуспальная.",
+      "en": "Cosy twin for two: two single beds or one king bed.",
+      "kz": "Жұпқа арналған жайлы бөлме: екі жеке немесе бір үлкен төсек."
     },
-    "price": 180,
+    "price": 120,
     "features": [
       "wifi",
       "tv",
@@ -50,6 +55,11 @@
       "safe",
       "breakfast"
     ],
+    "beds": {
+      "ru": "2 односпальные кровати или 1 большая двуспальная",
+      "en": "2 single beds or 1 king bed",
+      "kz": "2 жеке төсек немесе 1 үлкен қос төсек"
+    },
     "extraImages": [
       "images/room2-1.jpg",
       "images/room2-2.jpg",
@@ -61,14 +71,14 @@
     "id": 3,
     "image": "images/room3.jpg",
     "title": {
-      "ru": "Suite with Balcony",
-      "en": "Suite with Balcony",
-      "kz": "Suite with Balcony"
+      "ru": "Люкс с балконом",
+      "en": "Signature Suite",
+      "kz": "Балконы бар люкс"
     },
     "description": {
-      "ru": "Люкс с балконом и видом на Старый город.",
-      "en": "Suite with balcony overlooking the Old City.",
-      "kz": "Ескі қалаға қараған балконы бар люкс."
+      "ru": "Просторный люкс с террасой и панорамой Ичеришехера, идеален для длительного пребывания.",
+      "en": "Spacious suite with terrace overlooking Icherisheher, perfect for long stays.",
+      "kz": "Ічерішәһер көрінісі бар кең террасты люкс, ұзақ тұруға лайық."
     },
     "price": 260,
     "features": [
@@ -80,6 +90,11 @@
       "breakfast",
       "balcony"
     ],
+    "beds": {
+      "ru": "1 большая двуспальная кровать",
+      "en": "1 king bed",
+      "kz": "1 үлкен қос төсек"
+    },
     "extraImages": [
       "images/room3-1.jpg",
       "images/room3-2.jpg",

@@ -1,5 +1,5 @@
 <header class="site-header">
-  <nav class="navbar navbar-expand-lg navbar-light site-navbar">
+  <nav class="navbar navbar-expand-lg site-navbar">
     <div class="container">
       <a class="navbar-brand" href="index.html" aria-label="Old Baku Boutique Hotel">
         <span class="brand-mark">OB</span>
@@ -8,18 +8,22 @@
           <small>Boutique Hotel</small>
         </span>
       </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
+      <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
       <div class="collapse navbar-collapse" id="nav">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <ul class="navbar-nav mx-auto align-items-lg-center gap-lg-3">
           <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
           <li class="nav-item"><a class="nav-link" id="aboutLink" href="about.html">О нас</a></li>
           <li class="nav-item"><a class="nav-link" id="roomsLink" href="rooms.html">Номера</a></li>
           <li class="nav-item"><a class="nav-link" id="servicesLink" href="services.html">Услуги</a></li>
           <li class="nav-item"><a class="nav-link" id="galleryLink" href="gallery.html">Галерея</a></li>
           <li class="nav-item"><a class="nav-link" id="reviewsLink" href="testimonials.html">Отзывы</a></li>
-          <li class="nav-item dropdown">
+        </ul>
+        <div class="navbar-cta d-flex align-items-center gap-3">
+          <div class="dropdown lang-dropdown">
             <a class="nav-link dropdown-toggle lang-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Change language">
               <span class="flag current-flag" data-lang-current="ru">🇷🇺</span>
             </a>
@@ -28,11 +32,9 @@
               <li><a class="dropdown-item d-flex align-items-center gap-2 lang-item" href="#" data-lang="en"><span class="flag">🇺🇸</span><span>English</span></a></li>
               <li><a class="dropdown-item d-flex align-items-center gap-2 lang-item" href="#" data-lang="kz"><span class="flag">🇰🇿</span><span>Қазақша</span></a></li>
             </ul>
-          </li>
-          <li class="nav-item ms-lg-3">
-            <a class="btn btn-accent" id="bookingLink" href="booking_contacts.html">Бронирование</a>
-          </li>
-        </ul>
+          </div>
+          <a class="btn btn-accent" id="bookingLink" href="booking_contacts.html">Бронирование</a>
+        </div>
       </div>
     </div>
   </nav>

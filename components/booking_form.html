@@ -22,7 +22,8 @@
     </div>
     <div class="col-md-6">
       <label for="room" class="form-label" id="roomLabel">Тип номера</label>
-      <select class="form-select" id="room" required></select>
+      <select class="form-select" id="room" data-hint-target="bookingRoomHint" required></select>
+      <p class="booking-room-hint text-muted mt-2 is-hidden" id="bookingRoomHint"></p>
     </div>
     <div class="col-md-6">
       <label for="guests" class="form-label" id="guestsLabel">Количество гостей</label>

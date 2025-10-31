@@ -17,13 +17,8 @@ export const translations = {
     kz: "Жарық интерьер және әзірбайжандық қонақжайлылық — Тұғым мұнарасынан бірнеше қадам." 
   },
   bookingButton: { ru: "Забронировать сейчас", en: "Book Now", kz: "Қазір брондау" },
-<<<<<<<<< Temporary merge branch 1
-  discoverRooms: { ru: "Посмотреть номера", en: "Explore Rooms", kz: "Бөлмелерді қарау" },
-  heroBookingTitle: { ru: "Бронирование номера", en: "Book Your Stay", kz: "Бөлмені брондау" },
-=========
   discoverRooms: { ru: "Выбрать номер", en: "Choose a suite", kz: "Бөлме таңдаңыз" },
   heroBookingTitle: { ru: "Бронирование номера", en: "Book your stay", kz: "Бөлмені брондау" },
->>>>>>>>> Temporary merge branch 2
   heroSubmit: { ru: "Проверить доступность", en: "Check availability", kz: "Қолжетімділікті тексеру" },
   moreDetails: { ru: "Подробнее", en: "View details", kz: "Толығырақ" },
   bookNow: { ru: "Забронировать", en: "Book", kz: "Брондау" },
@@ -35,11 +30,14 @@ export const translations = {
     kz: "Ічэрішәхәр жүрегіндегі заманауи дизайн мен жеке сервисі бар бутик қонақүй." 
   },
 
-  roomsTitle: { ru: "Коллекция номеров", en: "Suite collection", kz: "Бөлмелер топтамасы" },
+  roomsTitle: { ru: "Коллекция номеров", en: "Rooms & Suites", kz: "Бөлмелер топтамасы" },
   servicesTitle: { ru: "Индивидуальный сервис", en: "Tailored services", kz: "Жеке қызметтер" },
   galleryTitle: { ru: "Галерея Old Baku Boutique", en: "Old Baku Boutique Gallery", kz: "Old Baku Boutique галереясы" },
   reviewsTitle: { ru: "Отзывы гостей", en: "Guest reviews", kz: "Қонақ пікірлері" },
   bookingTitle: { ru: "Связаться с Old Baku Boutique", en: "Contact Old Baku Boutique", kz: "Old Baku Boutique-пен байланысу" },
+  testimonialsTag: { ru: "Отзывы", en: "Testimonials", kz: "Пікірлер" },
+  testimonialsHeadline: { ru: "Что говорят гости?", en: "What Clients Say?", kz: "Қонақтар не дейді?" },
+  testimonialsRole: { ru: "Гость отеля", en: "Guest review", kz: "Қонақ пікірі" },
 
   name: { ru: "Имя", en: "Name", kz: "Аты" },
   email: { ru: "Email", en: "Email", kz: "Эл. пошта" },
@@ -51,15 +49,11 @@ export const translations = {
   guests: { ru: "Количество гостей", en: "Guests", kz: "Қонақтар" },
   submit: { ru: "Отправить бронирование", en: "Submit booking", kz: "Брондауды жіберу" },
 
-<<<<<<<<< Temporary merge branch 1
-  footerText: { ru: "© 2025 Old Baku Boutique Hotel. Все права защищены.", en: "© 2025 Old Baku Boutique Hotel. All rights reserved.", kz: "© 2025 Old Baku Boutique Hotel. Барлық құқықтар қорғалған." },
-=========
   footerText: {
     ru: "© 2025 Old Baku Boutique Hotel. Все права защищены.",
     en: "© 2025 Old Baku Boutique Hotel. All rights reserved.",
     kz: "© 2025 Old Baku Boutique Hotel. Барлық құқықтар қорғалған."
   },
->>>>>>>>> Temporary merge branch 2
 
   guestOptionOne: { ru: "1 гость", en: "1 guest", kz: "1 қонақ" },
   guestOptionTwo: { ru: "2 гостя", en: "2 guests", kz: "2 қонақ" },
@@ -113,4 +107,5 @@ export function initLanguage(defaultLang="ru"){
       }
     });
   }
+
 }

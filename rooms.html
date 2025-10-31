@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -13,7 +13,49 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div id="headerContainer"></div>
+  <div id="headerContainer">
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg site-navbar">
+        <div class="container">
+          <a class="navbar-brand" href="index.html" aria-label="Old Baku Boutique Hotel">
+            <span class="brand-mark">OB</span>
+            <span class="brand-text">
+              <strong>Old Baku</strong>
+              <small>Boutique Hotel</small>
+            </span>
+          </a>
+          <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav mx-auto align-items-lg-center gap-lg-3">
+              <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+              <li class="nav-item"><a class="nav-link" id="aboutLink" href="about.html">О нас</a></li>
+              <li class="nav-item"><a class="nav-link" id="roomsLink" href="rooms.html">Номера</a></li>
+              <li class="nav-item"><a class="nav-link" id="servicesLink" href="services.html">Услуги</a></li>
+              <li class="nav-item"><a class="nav-link" id="galleryLink" href="gallery.html">Галерея</a></li>
+              <li class="nav-item"><a class="nav-link" id="reviewsLink" href="testimonials.html">Отзывы</a></li>
+            </ul>
+            <div class="navbar-cta d-flex align-items-center gap-3">
+              <div class="dropdown lang-dropdown">
+                <a class="nav-link dropdown-toggle lang-toggle" href="#" role="button" aria-expanded="false" aria-label="Change language">
+                  <span class="flag current-flag" data-lang-current="ru">🇷🇺</span>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li><a class="dropdown-item d-flex align-items-center gap-2 lang-item" href="#" data-lang="ru"><span class="flag">🇷🇺</span><span>Русский</span></a></li>
+                  <li><a class="dropdown-item d-flex align-items-center gap-2 lang-item" href="#" data-lang="en"><span class="flag">🇺🇸</span><span>English</span></a></li>
+                  <li><a class="dropdown-item d-flex align-items-center gap-2 lang-item" href="#" data-lang="kz"><span class="flag">🇰🇿</span><span>Қазақша</span></a></li>
+                </ul>
+              </div>
+              <a class="btn btn-accent" id="bookingLink" href="booking_contacts.html">Бронирование</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+  </div>
 
   <main>
     <section class="page-hero">
@@ -26,6 +68,78 @@
     <section class="page-section bg-surface">
       <div class="container">
         <div id="roomsContainer" class="rooms-grid"></div>
+      </div>
+    </section>
+
+    <section class="page-section room-catalog">
+      <div class="container">
+        <div id="roomsDetailedContainer" class="room-detail-list">
+          <article class="room-detail" data-room-id="1">
+            <div class="room-detail__card">
+              <span class="room-detail__rate">150 ₼ / ночь</span>
+              <h3 class="room-detail__title">Стандартный трёхместный</h3>
+              <p class="room-detail__desc">Светлый номер для семьи или друзей: три односпальные кровати или комбинация 1+1.</p>
+              <p class="room-detail__beds">3 односпальные кровати или 1 односпальная + 1 большая двуспальная</p>
+              <ul class="features-list room-detail__features">
+                <li><i class="bi bi-wifi"></i><span>Wi‑Fi</span></li>
+                <li><i class="bi bi-tv"></i><span>TV</span></li>
+                <li><i class="bi bi-cup-hot"></i><span>Чайник</span></li>
+                <li><i class="bi bi-egg-fried"></i><span>Завтрак</span></li>
+              </ul>
+              <div class="room-detail__actions">
+                <button type="button" class="room-detail__details js-room-detail">Подробнее<span class="room-detail__details-arrow">→</span></button>
+                <a class="btn btn-accent ripple room-detail__book" href="booking_contacts.html?roomId=1&room=Стандартный%20трёхместный">Забронировать</a>
+              </div>
+            </div>
+            <div class="room-detail__image">
+              <img src="images/room1.jpg" alt="Стандартный трёхместный">
+            </div>
+          </article>
+
+          <article class="room-detail room-detail--reverse" data-room-id="2">
+            <div class="room-detail__card">
+              <span class="room-detail__rate">120 ₼ / ночь</span>
+              <h3 class="room-detail__title">Бюджетный двухместный</h3>
+              <p class="room-detail__desc">Тёплый номер для пары: две односпальные кровати или одна большая двуспальная.</p>
+              <p class="room-detail__beds">2 односпальные кровати или 1 большая двуспальная</p>
+              <ul class="features-list room-detail__features">
+                <li><i class="bi bi-wifi"></i><span>Wi‑Fi</span></li>
+                <li><i class="bi bi-tv"></i><span>TV</span></li>
+                <li><i class="bi bi-cup-hot"></i><span>Чайник</span></li>
+                <li><i class="bi bi-shield-lock"></i><span>Сейф</span></li>
+              </ul>
+              <div class="room-detail__actions">
+                <button type="button" class="room-detail__details js-room-detail">Подробнее<span class="room-detail__details-arrow">→</span></button>
+                <a class="btn btn-accent ripple room-detail__book" href="booking_contacts.html?roomId=2&room=Бюджетный%20двухместный">Забронировать</a>
+              </div>
+            </div>
+            <div class="room-detail__image">
+              <img src="images/room2.jpg" alt="Бюджетный двухместный">
+            </div>
+          </article>
+
+          <article class="room-detail" data-room-id="3">
+            <div class="room-detail__card">
+              <span class="room-detail__rate">260 ₼ / ночь</span>
+              <h3 class="room-detail__title">Люкс с балконом</h3>
+              <p class="room-detail__desc">Просторный люкс с террасой и панорамой Ичеришехера, идеально для длительного пребывания.</p>
+              <p class="room-detail__beds">1 большая двуспальная кровать</p>
+              <ul class="features-list room-detail__features">
+                <li><i class="bi bi-wifi"></i><span>Wi‑Fi</span></li>
+                <li><i class="bi bi-tv"></i><span>TV</span></li>
+                <li><i class="bi bi-snow"></i><span>Кондиционер</span></li>
+                <li><i class="bi bi-building"></i><span>Балкон</span></li>
+              </ul>
+              <div class="room-detail__actions">
+                <button type="button" class="room-detail__details js-room-detail">Подробнее<span class="room-detail__details-arrow">→</span></button>
+                <a class="btn btn-accent ripple room-detail__book" href="booking_contacts.html?roomId=3&room=Люкс%20с%20балконом">Забронировать</a>
+              </div>
+            </div>
+            <div class="room-detail__image">
+              <img src="images/room3.jpg" alt="Люкс с балконом">
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -46,7 +160,25 @@
     </section>
   </main>
 
-  <div id="footerContainer"></div>
+  <div id="footerContainer">
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row gy-4 align-items-center">
+          <div class="col-lg-6 text-lg-start text-center">
+            <h5 class="footer-brand mb-1">Old Baku Boutique Hotel</h5>
+            <p class="mb-0 text-muted" id="footerText">© 2025 Old Baku Boutique Hotel. Все права защищены.</p>
+          </div>
+          <div class="col-lg-6 text-lg-end text-center">
+            <ul class="footer-links list-unstyled d-inline-flex flex-wrap gap-3 mb-0">
+              <li><a href="services.html">Услуги</a></li>
+              <li><a href="booking_contacts.html">Контакты</a></li>
+              <li><a href="rooms.html">Номера</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
