@@ -29,13 +29,23 @@ html {
 
 body {
   font-family: var(--font-sans);
-  color: var(--color-ink);
-  background-color: var(--bg-body);
-  background-image: var(--bg-body-gradient);
+  color: #2a2117;
+  background: url("../images/bg-old-baku-luxury.jpg") no-repeat center top fixed;
+  background-size: cover;
+  background-attachment: fixed;
+  background-color: #f8f3eb;
   font-size: 16px;
   line-height: 1.7;
   min-height: 100%;
   letter-spacing: 0.01em;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-size: contain;
+    background-position: center top;
+    background-color: #fbf6ee;
+  }
 }
 
 .container {
@@ -2729,15 +2739,6 @@ textarea.form-control {
   .field-control {
     padding: 0.85rem 1rem;
   }
-}
-
-/* ===== шелковый фон для всего сайта ===== */
-body {
-  background:
-    radial-gradient(circle at top, rgba(255, 227, 190, 0.25), rgba(248, 242, 234, 1) 55%),
-    linear-gradient(135deg, rgba(177, 138, 91, 0.05), rgba(255, 255, 255, 0)),
-    #f8f2ea;
-  background-attachment: fixed;
 }
 
 /* ===== световой блик в hero ===== */
